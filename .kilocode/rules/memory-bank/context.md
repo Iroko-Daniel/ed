@@ -1,87 +1,69 @@
-# Active Context: Next.js Starter Template
+# Active Context: Dani Tech Website
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Project Status**: ✅ Complete - Full-stack website with MongoDB
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The project has been transformed from a Next.js starter to a complete Dani Tech website with HTML/CSS/JS frontend, Node.js/Express backend, and MongoDB database.
 
 ## Recently Completed
 
-- [x] Base Next.js 16 setup with App Router
-- [x] TypeScript configuration with strict mode
-- [x] Tailwind CSS 4 integration
-- [x] ESLint configuration
-- [x] Memory bank documentation
-- [x] Recipe system for common features
+- [x] Created Node.js/Express backend with MongoDB integration
+- [x] Built complete frontend with HTML, CSS, JavaScript
+- [x] Implemented contact form API with MongoDB storage
+- [x] Implemented newsletter subscription API
+- [x] Created responsive modern UI design
+- [x] Added smooth animations and interactivity
+- [x] Created comprehensive README with setup instructions
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
-| `.kilocode/` | AI context & recipes | ✅ Ready |
+| `backend/server.js` | Express server + MongoDB models | ✅ Complete |
+| `backend/package.json` | Backend dependencies | ✅ Complete |
+| `backend/.env` | Environment configuration | ✅ Complete |
+| `public/index.html` | Main website page | ✅ Complete |
+| `public/styles.css` | Complete styling | ✅ Complete |
+| `public/script.js` | Frontend interactivity | ✅ Complete |
+| `README.md` | Setup instructions | ✅ Complete |
 
-## Current Focus
+## Technology Stack
 
-The template is ready. Next steps depend on user requirements:
+- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB with Mongoose ODM
+- **Font Awesome**: Icons
+- **Google Fonts**: Poppins font family
 
-1. What type of application to build
-2. What features are needed
-3. Design/branding preferences
+## Running the Application
 
-## Quick Start Guide
+```bash
+# 1. Install dependencies
+cd backend && npm install
 
-### To add a new page:
+# 2. Ensure MongoDB is running
+# (local or Atlas connection in .env)
 
-Create a file at `src/app/[route]/page.tsx`:
-```tsx
-export default function NewPage() {
-  return <div>New page content</div>;
-}
+# 3. Start server
+cd backend && npm start
+
+# 4. Open http://localhost:3000
 ```
 
-### To add components:
+## API Endpoints
 
-Create `src/components/` directory and add components:
-```tsx
-// src/components/ui/Button.tsx
-export function Button({ children }: { children: React.ReactNode }) {
-  return <button className="px-4 py-2 bg-blue-600 text-white rounded">{children}</button>;
-}
-```
-
-### To add a database:
-
-Follow `.kilocode/recipes/add-database.md`
-
-### To add API routes:
-
-Create `src/app/api/[route]/route.ts`:
-```tsx
-import { NextResponse } from "next/server";
-
-export async function GET() {
-  return NextResponse.json({ message: "Hello" });
-}
-```
-
-## Available Recipes
-
-| Recipe | File | Use Case |
-|--------|------|----------|
-| Add Database | `.kilocode/recipes/add-database.md` | Data persistence with Drizzle + SQLite |
-
-## Pending Improvements
-
-- [ ] Add more recipes (auth, email, etc.)
-- [ ] Add example components
-- [ ] Add testing setup recipe
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/contacts` | Get all contacts |
+| POST | `/api/contacts` | Submit contact form |
+| DELETE | `/api/contacts/:id` | Delete contact |
+| POST | `/api/subscribe` | Newsletter signup |
+| GET | `/api/subscribers` | Get subscribers |
 
 ## Session History
 
 | Date | Changes |
 |------|---------|
-| Initial | Template created with base setup |
+| Initial | Template created with base Next.js setup |
+| Update | Transformed to Node.js/Express/MongoDB full-stack |
